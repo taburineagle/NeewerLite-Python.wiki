@@ -18,21 +18,21 @@ To use the CLI version of NeewerLite-Python, use the --cli parameter when you la
 
 `--temp=` or `--temperature=` - the color temperature to set the current light to (from **3200K-8500K**, if your light supports the higher temperatures)
 
-`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**)
+`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**%)
 
 **HSI mode-specific parameters:**
 
 `--hue=` - the color hue to set the light to (from **0-360**º)
 
-`--sat=` or `--saturation=` - the saturation (color intensity) to set the light to (from **0-100**)
+`--sat=` or `--saturation=` - the saturation (color intensity) to set the light to (from **0-100**%)
 
-`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**)
+`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**%)
 
 **ANM/SCENE mode-specific parameters:**
 
 `--scene=` or `--animation=` - Which animation to use (from **1-9**)
 
-`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**)
+`--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**%)
 
 **Examples:**
 
