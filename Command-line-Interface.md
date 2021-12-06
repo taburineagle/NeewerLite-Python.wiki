@@ -8,11 +8,11 @@ To use the CLI version of NeewerLite-Python, use the --cli parameter when you la
 
 **Other parameters available for CLI mode:**
 
-`--light=` - the MAC address of the light you want to control
-
-`--mode=` - the mode parameter specifies which mode to use (possible options are **CCT**, **HSI**, **ANM** or **SCENE**)
-
 `--silent` - start NeewerLite-Python in "quiet" mode, which prints fewer debug messages to the console
+
+`--light=` - the MAC address of the light you want to control - please note, if you don't specify a light, NeewerLite-Python will still calculate a bytestring, but not send any data to a light
+
+`--mode=` - the mode parameter specifies which mode to use (possible options are **CCT**, **HSI**, **ANM** or **SCENE**) - please note, if you specify a mode, but no parameters, NeewerLite-Python will use the mode defaults, listed below (*)
 
 **CCT mode-specific parameters:**
 
@@ -35,3 +35,17 @@ To use the CLI version of NeewerLite-Python, use the --cli parameter when you la
 `--bri=` or `--brightness=` or `--intensity=` - how bright to set the light (from **0-100**)
 
 **Examples:**
+
+`python3 ./NeewerLite-Python.py --cli --light=11:22:33:44:55:66 --mode=cct --temp=5200 --bri=50` - set light 11:22:33:44:55:66 to CCT mode, with a color temperature of 5200K, and set the brightness to 50%
+
+`python3 ./NeewerLite-Python.py --cli --light=11:22:33:44:55:66 --mode=hsi --hue=240 --sat=100 --brightness=100` - set light 11:22:33:44:55:66 to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100%
+
+`python3 ./NeewerLite-Python.py --cli --light=11:22:33:44:55:66 --mode=hsi` -- set light 11:22:33:44:55:66 to HSI mode, with the default HSI parameters (listed below)
+
+**Default mode parameters (if only the `mode` parameter is used, or one of the values are left out):**
+
+`CCT` mode - Default color temperature: **5600K** / Default brightness: **100%**
+
+`HSI` mode - Default hue: **240º** / Default saturation: **100%** / Default brightness: **100%**
+
+`ANM` or `SCENE` mode - Default animation : **1 (Police Sirens)** / Default brightness: **100%**
