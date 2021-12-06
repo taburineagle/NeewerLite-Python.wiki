@@ -42,7 +42,7 @@ To use the CLI version of NeewerLite-Python, use the --cli parameter when you la
 
 `python3 ./NeewerLite-Python.py --cli --light=11:22:33:44:55:66 --mode=hsi` -- set light 11:22:33:44:55:66 to HSI mode, with the default HSI parameters (listed below)
 
-**Default mode parameters (if only the `mode` parameter is used, or one of the values are left out):**
+***-Default mode parameters (if only the `mode` parameter is used, or one of the values are left out):**
 
 `CCT` mode - Default color temperature: **5600K** / Default brightness: **100%**
 
