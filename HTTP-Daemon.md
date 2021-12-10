@@ -26,6 +26,12 @@ Also, keep in mind, if you try to send any other command to the HTTP daemon, lik
 
 `http://127.0.0.1/NeewerLite-Python/list`
 
+`on` / `off` - turn the light on or off - please note, if you accidentally put _both_ parameters in the URL, _ON_ will be triggered
+
+`http://127.0.0.1/NeewerLite-Python/light=11:22:33:44:55:66|on`
+
+`http://127.0.0.1/NeewerLite-Python/light=11:22:33:44:55:66|off`
+
 `link=` - try to link to a specific light, either specified by the ID number of the light (like 1, 2, etc.), or by MAC address - you can specify multiple lights to link by using a semicolon (;) in between each light
 
 `http://127.0.0.1/NeewerLite-Python/link=2`
