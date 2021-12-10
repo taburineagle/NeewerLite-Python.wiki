@@ -10,7 +10,7 @@ Using the CLI, you can send one command to one light at a time (at the moment) -
 
 `--silent` - start NeewerLite-Python in "quiet" mode, which prints fewer debug messages to the console
 
-`--on` and `--off` - turn the light on or off - please note, if you accidentally put _both_ parameters on the CLI, _ON_ will be triggered
+`--on` / `--off` - turn the light on or off - please note, if you accidentally put _both_ parameters on the CLI, _ON_ will be triggered
 
 `--light=` - the MAC address of the light you want to control - please note, if you don't specify a light, NeewerLite-Python will still calculate a bytestring, but not send any data to a light
 
