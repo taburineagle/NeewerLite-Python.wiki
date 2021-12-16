@@ -37,3 +37,9 @@ _\* - In addition to the normal operation in this mode, several Neewer lights (s
 [[images/tab_HSI.png]]
 
 The HSI mode tab allows you to change hue, saturation and intensity for Neewer lights that allow HSI control.  Bi-color lights (like the SNL-660) don't allow full color gamut control, so for lights that don't allow it, you can turn access to this tab on or off.  The **Hue** slider adjusts the current base color you're sending to the light, with a gradient underneath showing an approximation of which color you're selecting.  The **Saturation** control adjusts how "vibrant" the color is (so for slightly dimmer red, select a hue of 0 and adjust the saturation down a little bit.)  The **Intensity (Brightness)** slider adjusts how bright the light currently is (so you can have, for example, full-on red, but slightly darker, adjust the hue slider to 0, and the saturation to 100%, but turn the brightness down a little bit.)
+
+**The Animation/Scene tab**
+
+[[images/tab_ANM.png]]
+
+The Animation/Scene mode tab allows you to load "scenes", which are pre-programmed animations for use with Neewer lights that support them.  Along with lights like the SNL-660 that don't allow HSI mode, they also won't allow ANM/SCENE modes, because they can't display multiple colors.  Most Neewer lights that support scenes let you use 9 separate ones, ranging from police sirens to lightning.  Clicking on the **scene button** tells the light to play that scene.  As before, the **Brightness** slider adjusts how bright the light is when displaying the scene.
