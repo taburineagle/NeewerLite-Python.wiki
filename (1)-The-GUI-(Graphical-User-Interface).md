@@ -1,6 +1,6 @@
 _Prerequisites needed for the CLI: **Bleak**, **PySide2**_
 
-The default way to use NeewerLite-Python is through the GUI, a graphical look at the lights NeewerLite-Python can control, what their last set mode was, and the controls to change either individual or multiple lights modes, color temperatures, brightness levels and more.  
+The default way to use NeewerLite-Python is through the GUI, a graphical look at the lights NeewerLite-Python can control, what their last set mode was, and the controls to change either individual or multiple lights modes, color temperatures, brightness levels and more.  To use the GUI, you need the PySide2 Python library installed.
 
 Here is an overview of the GUI, from top to bottom:
 
