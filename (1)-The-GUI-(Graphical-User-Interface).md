@@ -1,6 +1,6 @@
 _Prerequisites needed for the GUI: **Bleak**, **PySide2**_
 
-The default way to use NeewerLite-Python is through the GUI, a graphical look at the lights NeewerLite-Python can control, what their last set mode was, and the controls to change either individual or multiple lights modes, color temperatures, brightness levels and more.  To use the GUI, you need the PySide2 Python library installed.
+The default way to use NeewerLite-Python is through the GUI, a graphical look at the lights NeewerLite-Python can control, what their last set mode was, and the controls to change either individual or multiple lights' modes, color temperatures, brightness levels and more.  To use the GUI, you need the PySide2 Python library installed.
 
 Here is an overview of the GUI, from top to bottom:
 
@@ -43,3 +43,9 @@ The HSI mode tab allows you to change hue, saturation and intensity for Neewer l
 [[images/tab_ANM.png]]
 
 The Animation/Scene mode tab allows you to load "scenes", which are pre-programmed animations for use with Neewer lights that support them.  Along with lights like the SNL-660 that don't allow HSI mode, they also won't allow ANM/SCENE modes, because they can't display multiple colors.  Most Neewer lights that support scenes let you use 9 separate ones, ranging from police sirens to lightning.  Clicking on the **scene button** tells the light to play that scene.  As before, the **Brightness** slider adjusts how bright the light is when displaying the scene.
+
+**The Light Preferences tab**
+
+[[images/tab_Prefs.png]]
+
+The Light Preferences tab allows you to change preferences for individual lights.  You can give lights custom names (like "Spotlight", "Behind set", "Side fill", etc.), and change operational parameters.  **Allow wider range of color temperatures for the CCT slider** turns on the ability (for lights that support it, like the SL-80) to use a wider range of color temperatures with the CCT color temperature slider.  **This light can only use CCT mode** does two things - it turns off the HSI and ANM tabs for that specific light, and it sends the CCT information in a slightly different way (Bi-color lights, like the SNL-660, send the color temp/brightness data to those lights differently), which allows it to work with bi-color-only Neewer lights.  Saving the preferences creates a file with the same name as the MAC address (or, if you're on MacOS, the GUID) of that specific light, in a special folder called light_prefs in the directory that you have NeewerLite-Python installed in.
