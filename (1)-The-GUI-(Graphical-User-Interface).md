@@ -28,6 +28,6 @@ The Light Selector lets you choose the lights you want to work with.  You can se
 
 [[images/tab_CCT.png]]
 
-The CCT mode tab allows you to change the color temperature (from 3200K, which is colder white, to 5600\*K, which is warmer white) and brightness in CCT mode (which is basically various shades of white, similar to a Frezzi with color temperature filters) - all Neewer lights with app control allow CCT mode, but some don't allow HSI mode, so this tab is always accessible.  
+The CCT mode tab allows you to change the color temperature (from 3200K, which is colder white, to 5600\*K, which is warmer white) and brightness in CCT mode (which is basically various shades of white, similar to a Frezzi with color temperature filters) - all Neewer lights with app control allow CCT mode, but some don't allow HSI mode, so this tab is always accessible.  You can also turn the light(s) on or off from this tab by clicking the "Turn Light(s) On" or "Turn Light(s) Off" buttons at the bottom.
 
 \* - In addition to the normal operation in this mode, several Neewer lights (such as the SL-80) let you set the color temperature to a higher value than the default highest temperature of 5600K - for example, the SL-80 can go as high as 8300K.  So if you have the higher ranges turned on for the light you're controlling (settable in the Preferences tab, described below), NeewerLite-Python will attempt to send the higher color temp values once you slide past 5600K on the slider.
