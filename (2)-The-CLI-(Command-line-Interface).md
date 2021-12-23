@@ -8,6 +8,8 @@ Using the CLI, you can send one command to one light at a time (at the moment) -
 
 **Other parameters available for CLI mode:**
 
+`--list` - Runs a scan for Neewer lights in the area accessible to the program, and prints a list of the lights and their associated MAC addresses (or GUIDs in MacOS)
+
 `--silent` - start NeewerLite-Python in "quiet" mode, which prints fewer debug messages to the console
 
 `--on` / `--off` - turn the light on or off - please note, if you accidentally put _both_ parameters on the CLI, _ON_ will be triggered
