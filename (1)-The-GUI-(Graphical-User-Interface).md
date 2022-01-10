@@ -32,9 +32,9 @@ The Light Selector lets you choose the lights you want to work with.  The column
 
 **The MAC Address/GUID** column displays the MAC address (or if you're on MacOS, the GUID) of each light
 
-**The Linked** column displays whether a light is linked (it will show LINKED), not linked (it will show NOT LINKED), and what the current power state (ON or STBY) and channel the light is currently using - **NOTE!:** If a light disconnects from NeewerLite-Python for whatever reason (it loses power, goes out of range, etc.) - this will be the first place that is shown, by saying "Light disconnected!"
+**The Linked** column displays whether a light is linked (it will show LINKED), not linked (it will show NOT LINKED), and what the current power state (ON or STBY) and channel the light is currently using
 
-The **Status** column displays information about the current light ("Waiting to send...", "Waiting to connect...", "Light turned off/on", etc.), as well as the last mode (and the specific settings about that mode) once you send a command to the light
+The **Status** column displays information about the current light ("Waiting to send...", "Waiting to connect...", "Light turned off/on", etc.), as well as the last mode (and the specific settings about that mode) once you send a command to the light - **NOTE!:** If a light disconnects from NeewerLite-Python for whatever reason (it loses power, goes out of range, etc.) - this will be the first place that is shown, by saying "Light disconnected!"
 
 You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
 
