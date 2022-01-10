@@ -90,8 +90,8 @@ The Global Preferences tab allows you to change application-wide defaults for Ne
 
 At the very bottom of the Global Preferences tab are 2 buttons, **Reset Preferences to Defaults**, which restores all preferences to their default values, and **Save Global Preferences**, which writes the currently stored global preferences to a file called `NeewerLite-Python.prefs` in the folder you have the program stored in (which NeewerLite-Python loads when the program first launches).  **NOTE!:** If you reset all preferences to their default values (which does restore all current in-program preferences to their default) but do not click on the Save Global Preferences button afterwards (to write those defaults back to the `NeewerLite-Python.prefs` file), the last saved preferences will still be used when NeewerLite-Python re-launches.  If you want to run the program with no custom preferences, you can also delete the `NeewerLite-Python.prefs` file.
 
-**The Statusbar**
+**The Status Bar**
 
 [[images/statusbar.png]]
 
-The statusbar at the bottom of the screen shows the currently running operation (searching for lights, linking, etc.), or the current bytestring being calculated to send to the light.
+The status bar at the bottom of the screen shows the currently running operation (searching for lights, linking, etc.), or the current bytestring being calculated to send to the light.
