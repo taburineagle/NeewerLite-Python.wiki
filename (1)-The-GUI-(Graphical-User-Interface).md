@@ -86,6 +86,8 @@ The Global Preferences tab allows you to change application-wide defaults for Ne
 
 **Acceptable IPs to use for the HTTP Server** - This option determines the IP addresses NeewerLite-Python's HTTP server daemon will allow access from to disallow non-wanted access from outside addresses.  127.0.0.1 is included by default (the local machine's IP) to test the server out, along with some of the more common router IP ranges (192.168.\*.\* and 10.0.\*.\*).  Wildcards (ranges of IP addresses) are stored in the program as just blank spaces after the base IP address you want to add (so 192.168 is the same as 192.168.\*.\*, and 10.0 is the same as 10.0.\*.\*), and the HTTP server verifies each request from this list before granting access to control the lights the server has access to.  Please put one IP address (or IP wildcard) per line.
 
+**Custom GUI Keyboard Shortcut Mapping** - The rest of the Global Preferences tab is dedicated to this section, allowing you set custom keyboard mappings for any of the shortcuts in the program (check out [(1.1) Keyboard Shortcuts (Hotkeys)](https://github.com/taburineagle/NeewerLite-Python/wiki/(1.1)-Keyboard-Shortcuts-(Hotkeys)) for a list of all of the hotkeys and what they do).  To assign a new key to a hotkey, click on the white box, and type a new key combination into it (if you click the box and type CTRL-H, the shortcut will be set to CTRL-H, once you save the preferences).  To restore the default value for a hotkey, click on the X button to the right of the shortcut's white field.
+
 **The Statusbar**
 
 [[images/statusbar.png]]
