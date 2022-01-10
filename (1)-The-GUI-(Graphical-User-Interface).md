@@ -78,7 +78,7 @@ The Global Preferences tab allows you to change application-wide defaults for Ne
 
 **Print debug information to the console** - This option will disable NeewerLite-Python posting status updates (the "Background Thread Running" messages, and other similar statuses) to the console.  It's helpful in most cases to leave this option turned on, but you can disable the messages if you'd rather.
 
-**Remember the last parameters set for lights on exit** - This option saves the current mode (CCT/HSI/SCENE), as well as the current parameters for that mode (like color temperature, hue, saturation, brightness, scene, etc.) for each light in a "sidecar" file inside of a directory called `light_prefs`.  After finding lights in NeewerLite-Python, the program first looks for these custom files to set things up before adding the light to the light selector.  So you can leave a light in a specific mode, close the program, and launch it again 10 hours later exactly how it left off when you quit out.
+**Remember the last parameters set for lights on exit** - This option saves the current mode (CCT/HSI/SCENE), as well as the current parameters for that mode (like color temperature, hue, saturation, brightness, scene, etc.) for each light in a "sidecar" file named after the current light's MAC address (or GUID for MacOS) inside a directory called `light_prefs`.  After finding lights in NeewerLite-Python, the program first looks for these custom files to set things up before adding the light to the light selector.  So you can leave a light in a specific mode, close the program, and launch it again 10 hours later exactly how it left off when you quit out.
 
 **The Statusbar**
 
