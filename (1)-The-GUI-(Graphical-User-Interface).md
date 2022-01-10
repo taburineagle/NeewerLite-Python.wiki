@@ -70,6 +70,14 @@ The Light Preferences tab allows you to change preferences for individual lights
 
 [[images/tab_GlobalPrefs.png]]
 
+The Global Preferences tab allows you to change application-wide defaults for NeewerLite-Python.  The options available are:
+
+**Scan for Neewer lights on program launch** - This option, when turned on, will automatically scan for Neewer lights in your area when you first launch the program.  If you turn this off and re-launch NeewerLite-Python, the program will launch but not look for lights without a manual scan.
+
+**Automatically link to newly found lights** - This option will automatically attempt to link to any newly found Neewer lights, whether on launch or using a later manual scan.  Turned off, NeewerLite-Python will discover new lights, but you must manually link to them to be able to use them.
+
+**Print debug information to the console** - This option will disable NeewerLite-Python posting status updates (the "Background Thread Running" messages, and other similar statuses) to the console.  It's helpful in most cases to leave this option turned on, but you can disable the messages if you'd rather.
+
 **The Statusbar**
 
 [[images/statusbar.png]]
