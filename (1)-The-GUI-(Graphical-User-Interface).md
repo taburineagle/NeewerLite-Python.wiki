@@ -80,6 +80,10 @@ The Global Preferences tab allows you to change application-wide defaults for Ne
 
 **Remember the last parameters set for lights on exit** - This option saves the current mode (CCT/HSI/SCENE), as well as the current parameters for that mode (like color temperature, hue, saturation, brightness, scene, etc.) for each light in a "sidecar" file named after the current light's MAC address (or GUID for MacOS) inside a directory called `light_prefs`.  After finding lights in NeewerLite-Python, the program first looks for these custom files to set things up before adding the light to the light selector.  So you can leave a light in a specific mode, close the program, and launch it again 10 hours later exactly how it left off when you quit out.
 
+**Maximum Number of retries** - This option determines how many times NeewerLite-Python will attempt operations (linking, etc.) in all 3 program modes (GUI, CLI and HTTP).
+
+**Acceptable IPs to use for the HTTP Server** - This option determines the IP addresses NeewerLite-Python's HTTP server daemon will allow access from to disallow non-wanted access from outside addresses.  127.0.0.1 is included by default (the local machine's IP) to test out, along with some of the more common router IP ranges (192.168.*.* and 10.0.*.*).  Wildcards (ranges of IP addresses) are stored in the program as just blank spaces after the base IP address you want to add (so 192.168 is the same as 192.168.0.*.*, and 10.0 is the same as 10.0.*.*), and the HTTP server verifies each request before granting access to control the lights the server has access to.
+
 **The Statusbar**
 
 [[images/statusbar.png]]
