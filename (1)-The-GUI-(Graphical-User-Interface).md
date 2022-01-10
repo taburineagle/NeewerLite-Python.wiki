@@ -82,7 +82,7 @@ The Global Preferences tab allows you to change application-wide defaults for Ne
 
 **Maximum Number of retries** - This option determines how many times NeewerLite-Python will attempt operations (linking, etc.) in all 3 program modes (GUI, CLI and HTTP).
 
-**Acceptable IPs to use for the HTTP Server** - This option determines the IP addresses NeewerLite-Python's HTTP server daemon will allow access from to disallow non-wanted access from outside addresses.  127.0.0.1 is included by default (the local machine's IP) to test the server out, along with some of the more common router IP ranges (192.168.\*.\* and 10.0.\*.\*).  Wildcards (ranges of IP addresses) are stored in the program as just blank spaces after the base IP address you want to add (so 192.168 is the same as 192.168.\*.\*, and 10.0 is the same as 10.0.\*.\*), and the HTTP server verifies each request before granting access to control the lights the server has access to.
+**Acceptable IPs to use for the HTTP Server** - This option determines the IP addresses NeewerLite-Python's HTTP server daemon will allow access from to disallow non-wanted access from outside addresses.  127.0.0.1 is included by default (the local machine's IP) to test the server out, along with some of the more common router IP ranges (192.168.\*.\* and 10.0.\*.\*).  Wildcards (ranges of IP addresses) are stored in the program as just blank spaces after the base IP address you want to add (so 192.168 is the same as 192.168.\*.\*, and 10.0 is the same as 10.0.\*.\*), and the HTTP server verifies each request from this list before granting access to control the lights the server has access to.  Please put one IP address (or IP wildcard) per line.
 
 **The Statusbar**
 
