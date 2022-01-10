@@ -26,7 +26,17 @@ Forces a linking attempt for lights that may have not linked properly.  If there
 
 [[images/lightselector.png]]
 
-The Light Selector lets you choose the lights you want to work with.  You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
+The Light Selector lets you choose the lights you want to work with.  The columns in the Light Selector are:
+
+**The Light Name** column displays each light by its custom name (if there's one set for that light), its model type (such as "NEEWER-RGB660 PRO") and the detected signal level/RSSI from when the light was first detected (the closer to 0, the better the signal, the closer to -100, the weaker the signal)
+
+**The MAC Address/GUID** column displays the MAC address (or if you're on MacOS, the GUID) of each light
+
+**The Linked** column displays whether a light is linked (it will show LINKED), not linked (it will show NOT LINKED), and what the current power state (ON or STBY) and channel the light is currently using
+
+The **Status** column displays information about the current light ("Waiting to send...", "Waiting to connect...", "Light turned off/on", etc.), as well as the last mode (and the specific settings about that mode) once you send a command to the light
+
+You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
 
 **The Mode Selector tabs** - The mode selector tabs let you switch the light (or lights, if you have multiple ones selected) into the various color modes, CCT (for color temperature and brightness only), HSI (Hue Saturation Intensity, for full color gamut control of lights that allow it), and ANM (or SCENE) mode (for specialized animations that some lights allow) - click on a tab to change the light's mode to that mode, and then drag the sliders in the various modes to change the values of the light.  Here are a look at the various color mode tabs -
 
