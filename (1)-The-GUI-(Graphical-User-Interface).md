@@ -43,11 +43,18 @@ The standard default _Global presets_ are:
 
 There are two different types of custom presets, _Global presets_ (like the pre-defined ones mentioned above) and _Snapshot presets_.  _Global presets_ (they are _Global_ because they effect everything selected in the same way) store one set of parameters that you can call up for multiple lights (for example, one preset might store _CCT mode, 5200K, 100% brightness_) and loads those parameters for every light that's currently selected in the light selector (or all of the lights currently available if none are selected).  _Snapshot presets_ (named that way because they store a _snapshot_ of a bunch of configuration settings at once) are much more flexible, because they store multiple sets of light parameters in one preset - so, for example, if you have 2 different backlights using 2 different HSI values, a foreground light using a CCT value for a spotlight, as well as a 4th light that you want to turn off, you can save all of the light(s) parameters of all 4 lights in one _Snapshot preset_ to recall all at once at a later time.
 
-To store a new preset, right-click (or if you're on Mac and only have a one-button mouse, Control-click) and a dialog will ask you whether or not you want to save a _Global preset_, using the last parameters you've previously used or a _Snapshot preset_, which stores the last set parameter for each light individually.  When saving a _Snapshot preset_, you can also choose to save parameters for either all of the lights currently available, or (if you have one or more lights selected) just the lights you currently have selected.
+To store a new preset, right-click (or if you're on Mac and only have a one-button mouse, Control-click) and a dialog will ask you whether or not you want to save a _Global preset_, using the last parameters you've previously used, or a _Snapshot preset_, which stores the last set parameter for each light individually.  When saving a _Snapshot preset_, you can also choose to save parameters for either all of the lights currently available, or (if you have one or more lights selected) just the lights you currently have selected.
 
 To erase a custom preset and revert it back to the default setting, hold ALT down while right-clicking/Control-clicking a preset button.
 
-To recall a preset, left-click on the button that contains the preset you'd like to load.  If you hover over a _Snapshot preset_, a tool tip will display the parameters for each light that preset will affect, along with highlighing the same lights in the light selector in light green.  If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show "---LIGHT NOT AVAIALBLE AT THE MOMENT---" instead of the name/type of light that would normally show.
+To recall a preset, left-click on the button that contains the preset you'd like to load.  If you hover over a _Snapshot preset_, a tool tip will display the parameters for each light that preset will affect, along with highlighing the same lights in the light selector in light green.  
+
+**NOTES:**
+
+- If a _Snapshot preset_ is stored for two lights, but you have more than those 2 available, the preset will only affect the lights it was originally set for.  Because of this, in the example above, if you want to create a _Snapshot preset_ that only affects the 2 background HSI-set lights, you can set the preset for just those two lights when you create it.
+
+- If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show  
+"---LIGHT NOT AVAIALBLE AT THE MOMENT---" instead of the name/type of light that would normally show.
 
 [[images/snapshot-ToolTip.png]]
 
