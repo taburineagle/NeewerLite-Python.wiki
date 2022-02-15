@@ -22,7 +22,7 @@ Forces a linking attempt for lights that may have not linked properly.  If there
 
 The Light Selector lets you choose the lights you want to work with.  You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
 
-The **Custom Preset Buttons**
+**The Custom Preset Buttons**
 
 [[images/customPresets.png]]
 
