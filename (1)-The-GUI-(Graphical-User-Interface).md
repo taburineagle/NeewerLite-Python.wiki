@@ -22,6 +22,33 @@ Forces a linking attempt for lights that may have not linked properly.  If there
 
 The Light Selector lets you choose the lights you want to work with.  You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
 
+The **Custom Preset Buttons**
+
+[[images/customPresets.png]]
+
+_The example above shows several types of presets - a custom snapshot preset, a custom global preset, another custom snapshot preset, a default (preset) global snapshot, another custom snapshot preset, 2 default (preset) global presets, and a custom snapshot preset._
+
+ The **Custom Preset Buttons** allow you to store and recall customized preset parameters to be used with one (or multiple) lights at the same time.  By default, every one of the 8 preset buttons is assigned a default _Global preset_, which affects all lights that are currently selected in the same way.  If no lights are selected when you click on a _Global preset_, all of the lights available to NeewerLite-Python will be auto-selected.
+
+The standard default _Global presets_ are:
+
+**1** - CCT mode / 5600K / 100% brightness
+**2** - CCT mode / 3200K / 100% brightness
+**3** - CCT mode / 5600K / 0% brightness _(technically **off** in terms of brightness)_
+**4** - HSI mode / 0º hue / 100% saturation/ 20% intensity _(RED)_
+**5** - HSI mode / 240º hue / 100% saturation/ 20% intensity _(BLUE)_
+**6** - HSI mode / 120º hue / 100% saturation/ 20% intensity _(GREEN)_
+**7** - HSI mode / 300º hue / 100% saturation/ 20% intensity _(PURPLE)_
+**8** - HSI mode / 160º hue / 100% saturation/ 20% intensity _(CYAN)_
+
+There are two different types of custom presets, _Global presets_ (like the pre-defined ones mentioned above) and _Snapshot presets_.  _Global presets_ (they are _Global_ because they effect everything selected in the same way) store one set of parameters that you can call up for multiple lights (for example, one preset might store _CCT mode, 5200K, 100% brightness_) and loads those parameters for every light that's currently selected in the light selector (or all of the lights currently available if none are selected).  _Snapshot presets_ (named that way because they store a _snapshot_ of a bunch of configuration settings at once) are much more flexible, because they store multiple sets of light parameters in one preset - so, for example, if you have 2 different backlights using 2 different HSI values, a foreground light using a CCT value for a spotlight, as well as a 4th light that you want to turn off, you can save all of the light(s) parameters of all 4 lights in one _Snapshot preset_ to recall all at once at a later time.
+
+To store a new preset, right-click (or if you're on Mac and only have a one-button mouse, Control-click) and a dialog will ask you whether or not you want to save a _Global preset_, using the last parameters you've previously used or a _Snapshot preset_, which stores the last set parameter for each light individually.  When saving a _Snapshot preset_, you can also choose to save parameters for either all of the lights currently available, or (if you have one or more lights selected) just the lights you currently have selected.
+
+To erase a custom preset and revert it back to the default setting, hold ALT down while right-clicking/Control-clicking a preset button.
+
+To recall a preset, left-click on the button that contains the preset you'd like to load.  If you hover over a _Snapshot preset_, a tool tip will display the parameters for each light that preset will affect, along with highlighing the same lights in the light selector in light green.  If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show "---LIGHT NOT AVAIALBLE AT THE MOMENT---" instead of the name/type of light that would normally show.
+
 **The Mode Selector tabs** - The mode selector tabs let you switch the light (or lights, if you have multiple ones selected) into the various color modes, CCT (for color temperature and brightness only), HSI (Hue Saturation Intensity, for full color gamut control of lights that allow it), and ANM (or SCENE) mode (for specialized animations that some lights allow) - click on a tab to change the light's mode to that mode, and then drag the sliders in the various modes to change the values of the light.  Here are a look at the various color mode tabs -
 
 **The CCT Mode tab**
