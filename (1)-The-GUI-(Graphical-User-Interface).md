@@ -58,11 +58,11 @@ To recall a preset, left-click on the button that contains the preset you'd like
 
 [[images/snapshot-ToolTip.png]]
 
-_A Snapshot preset tool tip, showing which lights will be affected, and what their individual parameters are_
+_A Snapshot preset tool tip, showing which lights will be affected, and what their individual parameters are_.
 
 [[images/lightSelector-snapshot.png]]
 
-_The lights in the light selector being highlighted in light green, showing which ones are affected for a different snapshot preset_
+_The lights in the light selector being highlighted in light green, showing which ones are affected for a different snapshot preset_.
 
 **The Mode Selector tabs** - The mode selector tabs let you switch the light (or lights, if you have multiple ones selected) into the various color modes, CCT (for color temperature and brightness only), HSI (Hue Saturation Intensity, for full color gamut control of lights that allow it), and ANM (or SCENE) mode (for specialized animations that some lights allow) - click on a tab to change the light's mode to that mode, and then drag the sliders in the various modes to change the values of the light.  Here are a look at the various color mode tabs -
 
