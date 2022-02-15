@@ -4,12 +4,6 @@ The default way to use NeewerLite-Python is through the GUI, a graphical look at
 
 Here is an overview of the GUI, from top to bottom:
 
-**The Turn Light(s) Off/On buttons**
-
-[[images/button_turnOffOn.png]]
-
-The Turn Light(s) Off/On buttons puts the selected light (or _lights_, if you have multiple lights selected) into standby (or "power saving") mode, or turns them back on from standby mode.  Standby mode effectively turns the lights "off", but they'll still stay linked to NeewerLite-Python and can be turned back on at any time.  **NOTE!:** Some exclusively battery-powered Neewer lights, such as the SL-80 and the RGB176, turn off completely after being in standby mode for a short period of time (about 5-7 minutes) - once they turn off, they _will_ unlink from NeewerLite-Python and must physically be turned back on and re-linked to be usable again in the program.  Some of the larger lights, such as the SNL/RGB-660 _don't_ do this, and technically stay in power saving mode (and still linked to NeewerLite-Python) until you choose to turn them back on again through the program.  Also, if you currently have no lights selected in NeewerLite-Python, these buttons will be greyed out.
-
 **The Scan/Rescan button**
 
 [[images/button_Scan.png]] [[images/button_rescan.png]] 
@@ -26,19 +20,7 @@ Forces a linking attempt for lights that may have not linked properly.  If there
 
 [[images/lightselector.png]]
 
-The Light Selector lets you choose the lights you want to work with.  The columns in the Light Selector are:
-
-**The Light Name** column displays each light by its custom name (if there's one set for that light), its model type (such as "NEEWER-RGB660 PRO") and the detected signal level/RSSI from when the light was first detected (the closer to 0, the better the signal, the closer to -100, the weaker the signal)
-
-**The MAC Address/GUID** column displays the MAC address (or if you're on MacOS, the GUID) of each light
-
-**The Linked** column displays whether a light is linked (it will show LINKED), not linked (it will show NOT LINKED), and what the current power state (ON or STBY) and channel the light is currently using
-
-The **Status** column displays information about the current light ("Waiting to send...", "Waiting to connect...", "Light turned off/on", etc.), as well as the last mode (and the specific settings about that mode) once you send a command to the light
-
-**NOTE!:** If a light disconnects from NeewerLite-Python for whatever reason (it loses power, goes out of range, etc.) - the Linked and Status columns will be the first place that is shown, by saying "NOT LINKED" and "Light disconnected!", respectively.
-
-You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light (or _lights_, again, if you have multiple ones selected) is using.
+The Light Selector lets you choose the lights you want to work with.  You can select individual lights by clicking on one entry in the list, multiple lights by holding Ctrl down and clicking each one you want to control, or select all of them at once by hitting Ctrl-A (or Command-A, if you're on MacOS).  Once you have your lights selected, you can hit the Connect button to try linking to each of the lights you have selected, or move the sliders in the various color modes to change the current color mode that the light is using.
 
 The **Custom Preset Buttons**
 
@@ -73,7 +55,7 @@ To recall a preset, left-click on the button that contains the preset you'd like
 
 [[images/tab_CCT.png]]
 
-The CCT mode tab allows you to change the color temperature (from 3200ºK, which is colder white, to 5600º\*K, which is warmer white) and brightness in CCT mode (which is basically various shades of white, similar to a Frezzi with color temperature filters) - all Neewer lights with app control allow CCT mode, but some don't allow HSI mode, so this tab is always accessible.  The **Color Temperature** slider adjusts the current color temperature you're sending to the light, with a gradient underneath showing an approximation of the color temperature you're selecting.  The **Brightness** slider adjusts how bright the light is.
+The CCT mode tab allows you to change the color temperature (from 3200ºK, which is colder white, to 5600º\*K, which is warmer white) and brightness in CCT mode (which is basically various shades of white, similar to a Frezzi with color temperature filters) - all Neewer lights with app control allow CCT mode, but some don't allow HSI mode, so this tab is always accessible.  The **Color Temperature** slider adjusts the current color temperature you're sending to the light, with a gradient underneath showing an approximation of the color temperature you're selecting.  The **Brightness** slider adjusts how bright the light is.  You can also turn the light(s) on or off from this tab by clicking the **Turn Light(s) On** or **Turn Light(s) Off** buttons at the bottom.
 
 _\* - In addition to the normal operation in this mode, several Neewer lights (such as the SL-80) let you set the color temperature to a higher value than the default highest temperature of 5600ºK - for example, the SL-80 can go as high as 8300ºK.  So if you have the higher ranges turned on for the light you're controlling (settable in the Preferences tab, described below), NeewerLite-Python will attempt to send the higher color temp values once you slide past 5600ºK on the slider._
 
@@ -95,30 +77,8 @@ The Animation/Scene mode tab allows you to load "scenes", which are pre-programm
 
 The Light Preferences tab allows you to change preferences for individual lights.  You can give lights custom names (like "Spotlight", "Behind set", "Side fill", etc.), and change operational parameters.  **Allow wider range of color temperatures for the CCT slider** turns on the ability (for lights that support it, like the SL-80) to use a wider range of color temperatures with the CCT color temperature slider.  **This light can only use CCT mode** does two things - it turns off the HSI and ANM tabs for that specific light, and it sends the CCT information in a slightly different way (Bi-color lights, like the SNL-660, send the color temp/brightness data to those lights differently), which allows it to work with bi-color-only Neewer lights.  Saving the preferences creates a file with the same name as the MAC address (or, if you're on MacOS, the GUID) of that specific light, in a special folder called light_prefs in the directory that you have NeewerLite-Python installed in.
 
-**The Global Preferences tab** _(new in 0.7)_
-
-[[images/tab_GlobalPrefs.png]]
-
-The Global Preferences tab allows you to change application-wide defaults for NeewerLite-Python.  The options available are:
-
-**Scan for Neewer lights on program launch** - This option, when turned on, will automatically scan for Neewer lights in your area when you first launch the program.  If you turn this off, save the settings, and re-launch NeewerLite-Python, the program will launch but not look for lights without a manual scan.
-
-**Automatically link to newly found lights** - This option will automatically attempt to link to any newly found Neewer lights, whether on launch or using a later manual scan.  Turned off, NeewerLite-Python will discover new lights, but you must manually link to them to be able to use them.
-
-**Print debug information to the console** - This option will disable NeewerLite-Python posting status updates (the "Background Thread Running" messages, and other similar statuses) to the console.  It's helpful in most cases to leave this option turned on, but you can disable the messages if you'd rather.
-
-**Remember the last parameters set for lights on exit** - This option saves the current mode (CCT/HSI/SCENE), as well as the current parameters for that mode (like color temperature, hue, saturation, brightness, scene, etc.) for each light in a "sidecar" file named after the current light's MAC address (or GUID for MacOS) inside a directory called `light_prefs`.  After finding lights in NeewerLite-Python, the program first looks for these custom files to set things up before adding the light to the light selector.  So you can leave a light in a specific mode, close the program, and launch it again 10 hours later exactly how it left off when you quit out.
-
-**Maximum Number of retries** - This option determines how many times NeewerLite-Python will attempt operations (linking, etc.) in all 3 program modes (GUI, CLI and HTTP).
-
-**Acceptable IPs to use for the HTTP Server** - This option determines the IP addresses NeewerLite-Python's HTTP server daemon will allow access from to disallow non-wanted access from outside addresses.  127.0.0.1 is included by default (the local machine's IP) to test the server out, along with some of the more common router IP ranges (192.168.\*.\* and 10.0.\*.\*).  Wildcards (ranges of IP addresses) are stored in the program as just blank spaces after the base IP address you want to add (so 192.168 is the same as 192.168.\*.\*, and 10.0 is the same as 10.0.\*.\*), and the HTTP server verifies each request from this list before granting access to control the lights the server has access to.  Please put one IP address (or IP wildcard) per line.
-
-**Custom GUI Keyboard Shortcut Mapping** - The rest of the Global Preferences tab is dedicated to this section, allowing you set custom keyboard mappings for any of the shortcuts in the program (check out [(1.1) Keyboard Shortcuts (Hotkeys)](https://github.com/taburineagle/NeewerLite-Python/wiki/(1.1)-Keyboard-Shortcuts-(Hotkeys)) for a list of all of the hotkeys and what they do).  To assign a new key to a hotkey, click on the white box, and type a new key combination into it (if you click the box and type CTRL-H, the shortcut will be set to CTRL-H, once you save the preferences).  To restore the default value for a hotkey, click on the X button to the right of the shortcut's white field.
-
-At the very bottom of the Global Preferences tab are 2 buttons, **Reset Preferences to Defaults**, which restores all preferences to their default values, and **Save Global Preferences**, which writes the currently stored global preferences to a file called `NeewerLite-Python.prefs` in the folder you have the program stored in (which NeewerLite-Python loads when the program first launches).  **NOTE!:** If you reset all preferences to their default values (which does restore all current in-program preferences to their default) but do not click on the Save Global Preferences button afterwards (to write those defaults back to the `NeewerLite-Python.prefs` file), the last saved preferences will still be used when NeewerLite-Python re-launches.  If you want to run the program with no custom preferences, you can also delete the `NeewerLite-Python.prefs` file.
-
-**The Status Bar**
+**The Statusbar**
 
 [[images/statusbar.png]]
 
-The status bar at the bottom of the screen shows the currently running operation (searching for lights, linking, etc.), or the current bytestring being calculated to send to the light.
+The statusbar at the bottom of the screen shows the currently running operation (searching for lights, linking, etc.), or the current bytestring being calculated to send to the light.
