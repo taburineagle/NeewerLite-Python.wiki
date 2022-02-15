@@ -51,9 +51,9 @@ To recall a preset, left-click on the button that contains the preset you'd like
 
 **NOTES:**
 
-- If a _Snapshot preset_ is stored for two lights, but you have more than those 2 available, the preset will only affect the lights it was originally set for.  Because of this, in the example above, if you want to create a _Snapshot preset_ that only affects the 2 background HSI-set lights, you can set the preset for just those two lights when you create it.
+- If a _Snapshot preset_ is stored for two lights, but you have more than those 2 available, the preset will _only affect the lights it was originally set for_.  Because of this, in the example above, if you want to create a _Snapshot preset_ that only affects the 2 background HSI-set lights, you can set the preset for just those two lights when you create it.
 
-- If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show  
+- If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show:  
 "---LIGHT NOT AVAIALBLE AT THE MOMENT---" instead of the name/type of light that would normally show.
 
 [[images/snapshot-ToolTip.png]]
@@ -62,7 +62,7 @@ _A Snapshot preset tool tip, showing which lights will be affected, and what the
 
 [[images/lightSelector-snapshot.png]]
 
-_The lights in the light selector being highlighted in light green, showing which ones are affected for a specific snapshot_
+_The lights in the light selector being highlighted in light green, showing which ones are affected for a different snapshot preset_
 
 **The Mode Selector tabs** - The mode selector tabs let you switch the light (or lights, if you have multiple ones selected) into the various color modes, CCT (for color temperature and brightness only), HSI (Hue Saturation Intensity, for full color gamut control of lights that allow it), and ANM (or SCENE) mode (for specialized animations that some lights allow) - click on a tab to change the light's mode to that mode, and then drag the sliders in the various modes to change the values of the light.  Here are a look at the various color mode tabs -
 
