@@ -32,14 +32,14 @@ _The example above shows several types of presets - a custom snapshot preset, a 
 
 The standard default _Global presets_ are:
 
-**1** - CCT mode / 5600K / 100% brightness
-**2** - CCT mode / 3200K / 100% brightness
-**3** - CCT mode / 5600K / 0% brightness _(technically **off** in terms of brightness)_
-**4** - HSI mode / 0º hue / 100% saturation/ 20% intensity _(RED)_
-**5** - HSI mode / 240º hue / 100% saturation/ 20% intensity _(BLUE)_
-**6** - HSI mode / 120º hue / 100% saturation/ 20% intensity _(GREEN)_
-**7** - HSI mode / 300º hue / 100% saturation/ 20% intensity _(PURPLE)_
-**8** - HSI mode / 160º hue / 100% saturation/ 20% intensity _(CYAN)_
+**1** - CCT mode / 5600K / 100% brightness  
+**2** - CCT mode / 3200K / 100% brightness  
+**3** - CCT mode / 5600K / 0% brightness _(technically **off** in terms of brightness)_  
+**4** - HSI mode / 0º hue / 100% saturation/ 20% intensity _(RED)_  
+**5** - HSI mode / 240º hue / 100% saturation/ 20% intensity _(BLUE)_  
+**6** - HSI mode / 120º hue / 100% saturation/ 20% intensity _(GREEN)_  
+**7** - HSI mode / 300º hue / 100% saturation/ 20% intensity _(PURPLE)_  
+**8** - HSI mode / 160º hue / 100% saturation/ 20% intensity _(CYAN)_  
 
 There are two different types of custom presets, _Global presets_ (like the pre-defined ones mentioned above) and _Snapshot presets_.  _Global presets_ (they are _Global_ because they effect everything selected in the same way) store one set of parameters that you can call up for multiple lights (for example, one preset might store _CCT mode, 5200K, 100% brightness_) and loads those parameters for every light that's currently selected in the light selector (or all of the lights currently available if none are selected).  _Snapshot presets_ (named that way because they store a _snapshot_ of a bunch of configuration settings at once) are much more flexible, because they store multiple sets of light parameters in one preset - so, for example, if you have 2 different backlights using 2 different HSI values, a foreground light using a CCT value for a spotlight, as well as a 4th light that you want to turn off, you can save all of the light(s) parameters of all 4 lights in one _Snapshot preset_ to recall all at once at a later time.
 
@@ -48,6 +48,14 @@ To store a new preset, right-click (or if you're on Mac and only have a one-butt
 To erase a custom preset and revert it back to the default setting, hold ALT down while right-clicking/Control-clicking a preset button.
 
 To recall a preset, left-click on the button that contains the preset you'd like to load.  If you hover over a _Snapshot preset_, a tool tip will display the parameters for each light that preset will affect, along with highlighing the same lights in the light selector in light green.  If a light is stored in a _Snapshot preset_, but is not currently available to NeewerLite-Python (if it's currently turned off, for example), the tool tip will show "---LIGHT NOT AVAIALBLE AT THE MOMENT---" instead of the name/type of light that would normally show.
+
+[[images/snapshot-ToolTip.png]]
+
+_A Snapshot preset tool tip, showing which lights will be affected, and what their individual parameters are_
+
+[[images/lightSelector-snapshot.png]]
+
+_The lights in the light selector being highlighted in light green, showing which ones are affected for a specific snapshot_
 
 **The Mode Selector tabs** - The mode selector tabs let you switch the light (or lights, if you have multiple ones selected) into the various color modes, CCT (for color temperature and brightness only), HSI (Hue Saturation Intensity, for full color gamut control of lights that allow it), and ANM (or SCENE) mode (for specialized animations that some lights allow) - click on a tab to change the light's mode to that mode, and then drag the sliders in the various modes to change the values of the light.  Here are a look at the various color mode tabs -
 
