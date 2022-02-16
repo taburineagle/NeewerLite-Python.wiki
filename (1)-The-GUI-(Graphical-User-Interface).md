@@ -79,6 +79,8 @@ The Light Preferences tab allows you to change preferences for individual lights
 
 **The Global Preferences tab**
 
+**NOTE:** - To save any preferences, you **need** to click on the _Save Global Preferences_ button.  If you don't click on this button, your preferences will not be saved.
+ 
 The Global Preferences tab lets you set various settings that change how NeewerLite-Python operates, in GUI mode as well as in the CLI and HTTP modes.  The preferences available are:
 
 _Scan for Neewer lights on program launch_ (Default: Enabled) - If this option is enabled, NeewerLite-Python will search for nearby lights when the program launches GUI mode.  If you disable this option, the program will start as normal, but not look for any lights until you manually hit the Scan button at the upper right.
