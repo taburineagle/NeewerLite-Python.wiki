@@ -45,7 +45,7 @@ There are two different types of custom presets, _Global presets_, like the pre-
 
 To store a new preset, right-click (or if you're on Mac and only have a one-button mouse, Control-click) and a dialog will ask you whether or not you want to save a _Global preset_, using the last parameters you've previously used, or a _Snapshot preset_, which stores the last set parameter for each light individually.  When saving a _Snapshot preset_, you can also choose to save parameters for either all of the lights currently available, or (if you have one or more lights selected) just the lights you currently have selected.
 
-To erase a custom preset and revert it back to the default setting, hold ALT down while right-clicking (old hold option down on Mac while Control-clicking) a preset button.
+To erase a custom preset and revert it back to the default setting, hold ALT down while right-clicking (or hold option down on Mac while Control-clicking) a preset button.
 
 To recall a preset, left-click on the button that contains the preset you'd like to load.  If you hover over a _Snapshot preset_, a tool tip will display the parameters for each light that preset will affect, along with highlighing the same lights in the light selector in light green.  
 
