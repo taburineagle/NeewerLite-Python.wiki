@@ -35,11 +35,11 @@ The standard default _Global presets_ are:
 **1** - CCT mode / 5600K / 20% brightness  
 **2** - CCT mode / 3200K / 20% brightness  
 **3** - CCT mode / 5600K / 0% brightness _(technically **off** in terms of brightness)_  
-**4** - HSI mode / 0º hue / 100% saturation/ 20% intensity _(RED)_  
-**5** - HSI mode / 240º hue / 100% saturation/ 20% intensity _(BLUE)_  
-**6** - HSI mode / 120º hue / 100% saturation/ 20% intensity _(GREEN)_  
-**7** - HSI mode / 300º hue / 100% saturation/ 20% intensity _(PURPLE)_  
-**8** - HSI mode / 160º hue / 100% saturation/ 20% intensity _(CYAN)_  
+**4** - HSI mode / 0º hue / 100% saturation / 20% intensity _(RED)_  
+**5** - HSI mode / 240º hue / 100% saturation / 20% intensity _(BLUE)_  
+**6** - HSI mode / 120º hue / 100% saturation / 20% intensity _(GREEN)_  
+**7** - HSI mode / 300º hue / 100% saturation / 20% intensity _(PURPLE)_  
+**8** - HSI mode / 160º hue / 100% saturation / 20% intensity _(CYAN)_  
 
 There are two different types of custom presets, _Global presets_ (like the pre-defined ones mentioned above) and _Snapshot presets_.  _Global presets_ (they are _Global_ because they effect everything selected in the same way) store one set of parameters that you can call up for multiple lights (for example, one preset might store _CCT mode, 5200K, 100% brightness_) and loads those parameters for every light that's currently selected in the light selector (or all of the lights currently available if none are selected).  _Snapshot presets_ (named that way because they store a _snapshot_ of a bunch of configuration settings at once) are much more flexible, because they store multiple sets of light parameters in one preset - so, for example, if you have 2 different backlights using 2 different HSI values, a foreground light using a CCT value for a spotlight, as well as a 4th light that you want to turn off, you can save all of the light(s) parameters of all 4 lights in one _Snapshot preset_ to recall all at once at a later time.
 
