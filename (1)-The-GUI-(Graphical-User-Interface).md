@@ -77,6 +77,34 @@ The Animation/Scene mode tab allows you to load "scenes", which are pre-programm
 
 The Light Preferences tab allows you to change preferences for individual lights.  You can give lights custom names (like "Spotlight", "Behind set", "Side fill", etc.), and change operational parameters.  **Allow wider range of color temperatures for the CCT slider** turns on the ability (for lights that support it, like the SL-80) to use a wider range of color temperatures with the CCT color temperature slider.  **This light can only use CCT mode** does two things - it turns off the HSI and ANM tabs for that specific light, and it sends the CCT information in a slightly different way (Bi-color lights, like the SNL-660, send the color temp/brightness data to those lights differently), which allows it to work with bi-color-only Neewer lights.  Saving the preferences creates a file with the same name as the MAC address (or, if you're on MacOS, the GUID) of that specific light, in a special folder called light_prefs in the directory that you have NeewerLite-Python installed in.
 
+**The Global Preferences tab**
+
+The Global Preferences tab lets you set various settings that change how NeewerLite-Python operates, in GUI mode as well as in the CLI and HTTP modes.  The preferences available are:
+
+_Scan for Neewer lights on program launch_ (Default: Enabled) - If this option is enabled, NeewerLite-Python will search for nearby lights when the program launches GUI mode.  If you disable this option, the program will start as normal, but not look for any lights until you manually hit the Scan button at the upper right.
+
+_Automatically try to link to newly found lights_ (Default: Enabled) - If this option is enabled, NeewerLite-Python will automatically try to link to any lights it finds after a scan.  If you disable this option, the program will find new lights, but not attempt to link to them until you hit the Connect button at the upper right.
+
+_Print debug information to the console_ (Default: Enabled) - If this option is enabled, NeewerLite-Python will print information to the Python console about what is currently happening (or "Background Thread Running" if it's waiting for something to do).  If this option is diabled, NeewerLite-Python will greatly reduce the messages it sends to the console.  Some messages, such as saving preferences and other cleanup operations will still write to the console, but the messages will be greatly reduced.
+
+_Remember the last mode parameters set for lights on exit_ (Default: Disabled) - If this option is enabled, NeewerLite-Python will write a preferences file in the `light_prefs` folder for each individual light (the filenames for each light are based on each light's individual MAC addresse/GUID) when quitting out that saves the last set parameters for that light, so the next time you launch the program, the light settings will be where you last left them.  If this option is disabled, the program will not write those preference files, but if preferences files exist from a previous session, they will be loaded the next time NeewerLite-Python launches in GUI mode.
+
+_Save configuration of custom presets on exit_ (Default: Enabled) - If this option is enabled, NeewerLite-Python will write a custom preset preferences file (`customLights.prefs`) in the `light_prefs` folder.  This preference file saves all of the custom presets you set up using the Custom Preset buttons.  If this option is disabled, NeewerLite-Python will not save that preference file.  As with the above option, if there is a preference file from a previous session, the program will read that when the program launches in GUI mode, even if you have this option disabled.
+
+_Maximum Number of retries_ (Default: 6) - This option sets how many times NeewerLite-Python attempts to do specific things (trying to connect to a light, send to a light [in CLI mode], etc.) before giving up.
+
+_Acceptable IPs to use for the HTTP Server_ - This option specifies which IP addresses the HTTP server will allow control of the program from.  If the IP address of the machine you're making a request from isn't in the list, the server will send back an error.  By default, the main list includes `127.0.0.1`, as well as IP ranges `192.168.*.*` and `10.0.0.*` - to specify a wildcard IP range, leave the rest of the line blank - so to specify `192.168.*.*`, type in `192.168`.  Every new entry in this list should be separated by a new line, so if you have 3 separate IP addresses to add, hit ENTER between each one of them.
+
+_Whitelisted MAC Addresses/GUIDs_ - This option specifies "whitelisted" MAC addresees or GUIDs that NeewerLite-Python will allow into the list of lights available, whether or not they have the word "NEEWER" in the device's name.  This option was added by request for someone that had lights that were detected by NeewerLite-Python, but not allowed use of, because Bleak couldn't see the word "NEEWER" as part of the name.  This option may come in handy later on, if there are lights that use the Neewer control schemes, but are from another brand.
+
+_Custom GUI Keyboard Shortcut Mapping_ - This section allows setting custom keyboard shortcuts for any of the normal keyboard shortcuts NeewerLite-Python allows.  To set a keyboard shortcut, click on the old shortcut and type in a new key combination.  To clear any shortcut and reset it to the default, click on the X to the right to the shortcut.  
+
+[[Click here for a list of the standard default keyboard shortcuts|(1.1)-Keyboard-Shortcuts-(Hotkeys)]].
+
+_Reset Preferences to Defaults_ - Click this button to reset all preferences to their default values.
+
+_Save Global Preferences_ - Click this button to save your currently set preferences to a file in NeewerLite-Python's directory, `NeewerLite-Python.prefs`.
+
 **The Statusbar**
 
 [[images/statusbar.png]]
