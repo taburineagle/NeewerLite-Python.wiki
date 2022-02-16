@@ -32,8 +32,8 @@ _The example above shows several types of presets - a custom snapshot preset, a 
 
 The standard default _Global presets_ are:
 
-**1** - CCT mode / 5600K / 100% brightness  
-**2** - CCT mode / 3200K / 100% brightness  
+**1** - CCT mode / 5600K / 20% brightness  
+**2** - CCT mode / 3200K / 20% brightness  
 **3** - CCT mode / 5600K / 0% brightness _(technically **off** in terms of brightness)_  
 **4** - HSI mode / 0º hue / 100% saturation/ 20% intensity _(RED)_  
 **5** - HSI mode / 240º hue / 100% saturation/ 20% intensity _(BLUE)_  
