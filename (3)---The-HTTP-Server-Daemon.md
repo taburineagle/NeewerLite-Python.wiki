@@ -10,11 +10,11 @@ Once the HTTP server is running, it will accept commands from _local machines_ i
 
 Sending commands to the HTTP daemon using a web browser is simple, it needs the IP address of the machine you're currently running the daemon on, the path `/NeewerLite-Python/doAction?`, and a command very similar to the CLI interface.  For example:
 
-`http://127.0.0.1/NeewerLite-Python/doAction?list`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?list`
 
 Will show the currently available lights NeewerLite-Python can control.  If no lights are available to control yet, the web browser will report that, and provide a link to search for lights near by.  URL commands issued to the HTTP daemon all take the same structure, and multiple commands issued together (such as setting HSI mode, with a specific hue, brightness, etc.) are joined together in the URL using an ampersand (&) character.  For example:
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI&hue=240&bri=50`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI&hue=240&bri=50`
 
 Will send 11:22:33:44:55:66 _(only if it's already been discovered by NeewerLite-Python)_ a command to go into HSI mode, with a hue of 240º and brightness set to 50%.
 
@@ -24,27 +24,27 @@ Also, keep in mind, if you try to send any other command to the HTTP daemon, lik
 
 `list` - list the lights currently available to NeewerLite-Python to control, by ID number, custom name (if a preferences file exists), light type, MAC address and the last value sent to the light
 
-`http://127.0.0.1/NeewerLite-Python/doAction?list`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?list`
 
 `on` / `off` - turn the light on or off - please note, if you accidentally put _both_ parameters in the URL, _ON_ will be triggered
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&on`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&on`
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&off`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&off`
 
 `link=` - try to link to a specific light, either specified by the ID number of the light (like 1, 2, etc.), or by MAC address - you can specify multiple lights to link by using a semicolon (;) in between each light
 
-`http://127.0.0.1/NeewerLite-Python/doAction?link=2`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?link=2`
 
-`http://127.0.0.1/NeewerLite-Python/doAction?link=11:22:33:44:55:66`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?link=11:22:33:44:55:66`
 
-`http://127.0.0.1/NeewerLite-Python/doAction?link=1;2`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?link=1;2`
 
 `light=` - the light you want to control, either specified by the ID number of the light, or the MAC address, similar to the above - also similar to the above, you can specify multiple lights to control by using a semicolon (;) in between each light
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=2`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=2`
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66`
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66`
 
 `http://127.0.0.1/NeewerLite-Python/doAction?light=1;2`
 
@@ -72,19 +72,19 @@ The rest of the options basically follow the same characteristics as the CLI int
 
 **Examples:** - _Note: these 3 examples are the same as the examples on the CLI page:_
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=CCT&temp=5200&bri=50` - set light 11:22:33:44:55:66 to CCT mode, with a color temperature of 5200K, and set the brightness to 50%
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=CCT&temp=5200&bri=50` - set light 11:22:33:44:55:66 to CCT mode, with a color temperature of 5200K, and set the brightness to 50%
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI&hue=240&sat=100&brightness=100` - set light 11:22:33:44:55:66 to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100%
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI&hue=240&sat=100&brightness=100` - set light 11:22:33:44:55:66 to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100%
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI` - set light 11:22:33:44:55:66 to HSI mode, with the default HSI parameters (\* listed below)
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66&mode=HSI` - set light 11:22:33:44:55:66 to HSI mode, with the default HSI parameters (\* listed below)
 
 **Multiple light control examples:**
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=1;3;4&mode=HSI&hue=240&sat=100&brightness=100` - set lights with IDs 1, 3 and 4 to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100% - to send to lights 3 and 4, NeewerLite-Python will need to have lights found in that range.  If you ask for a light ID that's not in the currently available range, the HTTP daemon will just skip over that light.
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=1;3;4&mode=HSI&hue=240&sat=100&brightness=100` - set lights with IDs 1, 3 and 4 to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100% - to send to lights 3 and 4, NeewerLite-Python will need to have lights found in that range.  If you ask for a light ID that's not in the currently available range, the HTTP daemon will just skip over that light.
 
 Alternatively,
 
-`http://127.0.0.1/NeewerLite-Python/doAction?light=11:22:33:44:55:66;3;4&mode=HSI&hue=240&sat=100&brightness=100` - set the light with MAC address 11:22:33:44:55:66, along with lights 3 and 4, to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100%
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?light=11:22:33:44:55:66;3;4&mode=HSI&hue=240&sat=100&brightness=100` - set the light with MAC address 11:22:33:44:55:66, along with lights 3 and 4, to HSI mode, with the hue set to 240º (blue), with saturation and brightness set to 100%
 
 **\* - Default mode parameters (if only the `mode` parameter is used, or one of the values are left out):**
 
