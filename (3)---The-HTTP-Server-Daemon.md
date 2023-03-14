@@ -22,6 +22,10 @@ Also, keep in mind, if you try to send any other command to the HTTP daemon, lik
 
 **HTTP commands you can send the daemon:**
 
+`discover` - tell NeewerLite-Python to scan/re-scan for lights
+
+`http://127.0.0.1:8080/NeewerLite-Python/doAction?discover`
+
 `list` - list the lights currently available to NeewerLite-Python to control, by ID number, custom name (if a preferences file exists), light type, MAC address and the last value sent to the light
 
 `http://127.0.0.1:8080/NeewerLite-Python/doAction?list`
